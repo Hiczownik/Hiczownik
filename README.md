@@ -9,7 +9,7 @@ Invoicing for small Polish businesses, integrated with **KSeF 2.0**, the nationa
 `.NET 10` `EF Core` `PostgreSQL` `Angular 22` `Hangfire` `xUnit` `Testcontainers` `Docker`
 
 **[FileHolder](https://github.com/Hiczownik/FileHolder)** · live: **[fileholder.app](https://fileholder.app)**
-File sharing with end-to-end encryption: files are encrypted in the browser (AES-256-GCM, Argon2id), so the server never sees the files or the keys. Streamed decryption of multi-GB files, parallel multipart upload to Cloudflare R2, CI/CD with automatic rollback, monitoring.
+File sharing with end-to-end encryption: files are encrypted in the browser (AES-256-GCM, Argon2id), so the server never sees the files or the keys. Streamed decryption of large files (tested with 1.5 GB on an iPhone), parallel multipart upload to Cloudflare R2, CI/CD with automatic rollback, monitoring.
 `.NET 10` `React 19` `TypeScript` `WebCrypto` `PostgreSQL` `Playwright` `k6` `OpenTelemetry`
 
 ### What I work with
